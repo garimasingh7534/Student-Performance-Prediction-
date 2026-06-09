@@ -104,6 +104,8 @@ Dataset is synthetically generated using realistic distributions based on educat
 
 ## 👩‍💻 Author
 
-**Ishika**  
+**Garima Singh**
+**Annu Gupta**
+**Supriya Singh**
 MCA Student  
 _Student Performance Prediction — Mini Project_
