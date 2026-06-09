@@ -3,7 +3,7 @@
 A machine learning web application that predicts student exam marks and mental wellness based on cognitive and behavioral factors.
 
 ## 🔗 Live Demo
-> _Deploy on Streamlit Cloud and paste your URL here_
+[https://student-performance-garima.streamlit.app/](https://student-performance-garima.streamlit.app/)
 
 ---
 
